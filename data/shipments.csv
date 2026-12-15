@@ -1,0 +1,3 @@
+shp-101,car engines,sup-01,200,rte-a,18,delayed,30,strom
+shp-102,microchips,sup-02,500,rte-b,14,ordered,0,none
+shp-103,ghj,sup-01,1000000,rte-b,14,rerouted,0,rerouted_to_rte-b
